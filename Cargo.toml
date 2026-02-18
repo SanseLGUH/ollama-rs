@@ -1,0 +1,18 @@
+[package]
+name = "ollama"
+version = "0.1.0"
+edition = "2021"
+authors = ["SanseL <4462.sansel.dev@gmail.com>"]
+description = "Ollama API client for Rust"
+license = "MIT"
+repository = "https://github.com/SanseLGUH/ollama-rs"
+homepage = "https://github.com/SanseLGUH/ollama-rs"
+readme = "README.md"
+keywords = ["ollama", "llm", "ai", "api", "client"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
